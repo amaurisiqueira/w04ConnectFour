@@ -1,0 +1,107 @@
+/* w04ConnectFour.styles.css - HUECOS VISIBLES */
+:root {
+  --board-bg: #003087;
+  --player1: #ff0000;
+  --player2: #ffaa00;
+}
+
+div.board {
+  margin-top: 1em;
+  width: 30em;
+  height: 24em;
+  background: var(--board-bg) !important;
+  border: 10px solid #001;
+  border-radius: 12px;
+  display: grid !important; /* ← GRID 7x6 */
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.25em;
+  padding: 0.4em;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+
+span.container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.container span {
+  /* ← HUECOS BLANCOS */
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  width: 70%;
+  height: 70%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95) !important;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.8),
+    inset 0 2px 4px rgba(0, 0, 0, 0.1),
+    0 2px 4px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+span[class*="player"] {
+  position: absolute;
+  width: 3em;
+  height: 3em;
+  border-radius: 50%;
+  z-index: 20;
+  top: -100vh;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: top 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.player1 {
+  background: var(--player1) !important;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+}
+.player2 {
+  background: var(--player2) !important;
+  box-shadow: 0 4px 12px rgba(255, 170, 0, 0.4);
+}
+
+.col0 {
+  left: 5%;
+}
+.col1 {
+  left: 20%;
+}
+.col2 {
+  left: 35%;
+}
+.col3 {
+  left: 50%;
+}
+.col4 {
+  left: 65%;
+}
+.col5 {
+  left: 80%;
+}
+.col6 {
+  left: 95%;
+}
+
+.drop1 {
+  top: 78%;
+}
+.drop2 {
+  top: 65%;
+}
+.drop3 {
+  top: 52%;
+}
+.drop4 {
+  top: 39%;
+}
+.drop5 {
+  top: 26%;
+}
+.drop6 {
+  top: 13%;
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "u32VQ0vXxr0=",
+  "success": true,
+  "projectFilePath": "/home/disco_c/OneDrive/BYU/2026_term1/w04/w04ConnectFour/w04ConnectFour.csproj",
+  "expectedPackageFiles": [
+    "/home/am/.nuget/packages/microsoft.netcore.app.ref/9.0.11/microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
+    "/home/am/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.11/microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512",
+    "/home/am/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.11/microsoft.netcore.app.host.linux-x64.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
